@@ -1,0 +1,29 @@
+{
+  "groups": [
+    {
+      "tag": "validation",
+      "label": "Validation",
+      "items": [
+        { "img": "assets/fig02_validation.jpg", "caption": "Validation of the numerical model against experimental results." },
+        { "img": "assets/fig03_hysteresis.jpg", "caption": "Comparison of the measured hysteresis loops with the numerical model." }
+      ]
+    },
+    {
+      "tag": "accuracy",
+      "label": "Accuracy",
+      "items": [
+        { "img": "assets/fig08_parity.jpg", "caption": "Predicted against simulated ductility demand for unseen piers." },
+        { "img": "assets/fig09_closed_loop.jpg", "caption": "Recursive prediction against the number of previous earthquakes for the longer sequences." },
+        { "img": "assets/fig10_ablation.jpg", "caption": "Error increase of the logarithmic ductility demand after removal or replacement of one component of PROM-STN." }
+      ]
+    },
+    {
+      "tag": "lives",
+      "label": "Service lives",
+      "items": [
+        { "img": "assets/fig13_replay.jpg", "caption": "Service lives simulated with PROM-STN against the numerical model." },
+        { "img": "assets/fig14_resilience.jpg", "caption": "Life cycle resilience from 120,000 simulated service lives." }
+      ]
+    }
+  ]
+}
